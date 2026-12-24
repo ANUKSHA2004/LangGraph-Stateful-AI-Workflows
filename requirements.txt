@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-core
+langchain-openai
+langchain-ibm
+ibm-watsonx-ai
+openai
+python-dotenv
+typing-extensions
+ipython
+jupyter
+ipykernel
