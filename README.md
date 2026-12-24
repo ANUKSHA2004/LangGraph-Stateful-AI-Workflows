@@ -60,9 +60,6 @@ The project explores both linear and cyclical workflows to demonstrate how AI ag
 | IPython | Workflow Visualization |
 | IBM Skills Network Labs | Development Environment |
 
-## 🏗️ System Architecture
-
-![System Architecture](architecture/langgraph-workflows.png)
 
 ## 🧠 Core LangGraph Components
 
@@ -241,32 +238,6 @@ jupyter notebook
 Open the project notebook and execute the cells sequentially.
 
 When using IBM Skills Network Labs, skip the local API configuration section and follow the hosted lab instructions.
-
-## 📸 Project Screenshots
-
-### 1. Development Environment
-
-![Lab Environment](screenshots/01_lab_environment.png)
-
-### 2. State Schema Definition
-
-![State Definition](screenshots/02_state_definition.png)
-
-### 3. Nodes and Graph Construction
-
-![Graph Construction](screenshots/03_graph_construction.png)
-
-### 4. User Authentication Workflow
-
-![Authentication](screenshots/04_authentication_workflow.png)
-
-### 5. LangGraph Workflow Visualization
-
-![Workflow Visualization](screenshots/05_workflow_visualization.png)
-
-### 6. AI Question Answering System
-
-![Question Answering](screenshots/06_question_answering.png)
 
 ## 🧩 Key Concepts Covered
 
